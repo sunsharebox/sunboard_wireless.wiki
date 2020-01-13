@@ -1,0 +1,19 @@
+Cette page décrit le projet de shield pour l'acquisition des données d'énergie vers le raspberry pour le projet sunshare.
+
+Article du projet boxenergie sunshare
+
+Pour les plus aguerris, le projet est décrit en détails ici : étude matériel sunshare
+
+Notre objectif Proposer au plus grand nombre une box énergie pour moins de 100€ et sans abonnement. Nous voulons permettre à chacun de suivre sa consommation électrique, sa production et son autoconsommation. Nous voulons ouvrir ce projet à d’autres initiatives en faveur des énergies renouvelables pour tous.
+
+La box énergie
+Nous nous sommes appuyés sur le Raspberry pi et nodered et avons développé une première fonctionnalité visible sur le site demo.sunshare.fr. C’est notre premier pas ! 95€ ...... mais on peut faire encore moins !
+
+écran sunshare de démonstration sur : http://sunshare.fr/assets/images/ShieldSunShare2.png
+
+
+
+Nous pensons que ce projet est prometteur et faisons appel à la communauté de makers et développeurs opensource pour l’ajout de nouvelles fonctionnalités
+
+Ecrire à contact@sunshare.fr
+
